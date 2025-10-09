@@ -22,7 +22,7 @@ platform :android do
     sh "fvm flutter build apk --release --no-tree-shake-icons"
     firebase_app_distribution( #security wise: app id and token should be secured
         app: "1:296156159407:android:1fb9d049760508f046635a",
-        firebase_cli_token: "1//03iYQUzEeaZ1ICgYIARAAGAMSNwF-L9IrOc1ilb8gA5DD25a6YvbfPLC0ofgNH1fD-GfjTdvdZpmd9Ld5CvPMyp7FhdoUyv-8S7w",
+        firebase_cli_token: ENV['FIREBASE_CLI_TOKEN'],
         android_artifact_type: "APK",
         android_artifact_path: "../build/app/outputs/apk/release/app-release.apk",
         testers: "hamdymahmed652@gmail.com",
