@@ -18,8 +18,8 @@ default_platform(:android)
 platform :android do
   desc "Lane for Android Firebase App Distribution"
   lane :firebase_distribution do
-    sh "fvm flutter clean"
-    sh "fvm flutter build apk --release --no-tree-shake-icons"
+    sh "flutter clean"
+    sh "flutter build apk --release --no-tree-shake-icons"
     firebase_app_distribution( #security wise: app id and token should be secured
         app: "1:296156159407:android:1fb9d049760508f046635a",
         firebase_cli_token: ENV['FIREBASE_CLI_TOKEN'],
