@@ -1,4 +1,4 @@
-package com.example.firebase_app_distribution
+package com.cicd.fastlane.flutter
 
 import io.flutter.embedding.android.FlutterActivity
 
